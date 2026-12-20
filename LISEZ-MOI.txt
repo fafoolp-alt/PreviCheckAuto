@@ -1,0 +1,24 @@
+PRÉVI CHECK AUTO — VERSION À PUBLIER
+
+CONTENU
+- index.html : application (rapport PDF, historique, modification des contrôles, aide).
+- sw.js : mise à jour du cache de l’application.
+- manifest.webmanifest et icônes : installation PWA sur téléphone.
+
+MISE EN LIGNE SUR GITHUB
+1. Décompressez cette archive.
+2. Dans le dépôt GitHub PreviCheckAuto, branche main, remplacez les fichiers index.html et sw.js à la racine par ceux de cette archive.
+3. Vérifiez que manifest.webmanifest, icon-192.png et icon-512.png sont également présents à la racine (vous pouvez les remplacer par ceux de l’archive).
+4. Validez avec Commit changes.
+5. Dans Settings > Pages, vérifiez que GitHub Pages publie depuis la branche main et le dossier /(root).
+6. Ouvrez https://fafoolp-alt.github.io/PreviCheckAuto/ puis actualisez l’application. Si elle reste sur l’ancienne version, fermez-la complètement et rouvrez le lien pour laisser le nouveau cache s’installer.
+
+UTILISATION
+- Renseigner les informations du véhicule puis démarrer le contrôle.
+- Déplier les catégories et choisir OK, Défaut ou N/C pour chaque point.
+- Enregistrer pour conserver le contrôle dans l’historique de ce navigateur/téléphone.
+- Depuis l’historique : « Revoir le rapport » ouvre le rapport ; « Modifier le contrôle » recharge les données pour les corriger. Enregistrer met à jour le contrôle existant.
+- Pour créer le PDF, ouvrir le rapport puis utiliser « Imprimer / Enregistrer en PDF ». Sur Android, choisir « Enregistrer au format PDF » dans la fenêtre d’impression. Sur iPhone, utiliser les options d’impression/partage proposées par iOS.
+
+IMPORTANT
+Les données et photos sont stockées localement dans le navigateur/appareil. Elles ne sont pas synchronisées entre appareils. Conserver le PDF du client et effectuer les sauvegardes nécessaires. Cette fiche est une pré-inspection d’atelier et ne remplace pas un contrôle technique réglementaire.
